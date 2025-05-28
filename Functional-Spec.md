@@ -1,4 +1,5 @@
 - content간 로딩 방법 -> JS
+- 이름 / 기술 / 설명 순서로 기재
 ```
 - header : grid
   | -- 광고 : flex

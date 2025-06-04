@@ -37,4 +37,4 @@
 ## 기타 링크
 - [Figma 디자인 시안 링크](https://www.figma.com/design/DzrOXpALRorID49t7hYxpg/MarketKarly?node-id=7141-2726&t=Mn9pPGzDOziolgX5-0)
 - [Github 저장소](https://github.com/FRONTENDBOOTCAMP-14th/project_team_6)
-- [배포 주소](ui-pjt-6.netlify.app)
+- [배포 주소](https://ui-pjt-6.netlify.app/)

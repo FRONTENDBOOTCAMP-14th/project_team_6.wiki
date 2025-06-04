@@ -1,5 +1,7 @@
 # 6th Sense - Blue Mall Wiki 🌐
-식스센스(6조)의 마켓컬리를 기반으로 한 쇼핑몰 UI 프로젝트
+### 식스센스(6조)의 마켓컬리를 기반으로 한 쇼핑몰 UI 프로젝트
+![블루몰 미리보기 이미지](https://github.com/user-attachments/assets/c4645730-ef33-4dcc-a8fd-1f689ba30e51)
+>Blue Mall 미리보기 이미지
 
 ## 목차
 

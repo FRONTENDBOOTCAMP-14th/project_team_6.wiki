@@ -33,7 +33,7 @@
 | 윤동식 (조장) | ENTJ   | 일산 | 4월 29일 | 조장      |
 | 이수진     | ISTP   | 서울 | 3월 22일 |           |
 
-> 팀원별 구현 기능은 [[02_팀원_및_역할|02. 팀원 및 역할]] 문서에서 확인하세요.
+> 팀원별 구현 기능은 [[02_팀원_및_역할|02. 팀원 & 역할]] 문서에서 확인하세요.
 
 ## 기타 링크
 - [Figma 디자인 시안 링크](https://www.figma.com/design/DzrOXpALRorID49t7hYxpg/MarketKarly?node-id=7141-2726&t=Mn9pPGzDOziolgX5-0)
